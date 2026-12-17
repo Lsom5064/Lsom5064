@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 246" width="1080" height="246" role="img" aria-labelledby="title description">
+  <title id="title">JungMin Lee</title>
+  <desc id="description">Human–Computer Interaction at HAI Lab, Kangwon National University</desc>
+  <defs><clipPath id="frame"><rect width="1080" height="246" rx="18"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="246" fill="#eff3ff"/>
+    <g fill="none" stroke="#2b4fe6" stroke-width="1.7">
+    <ellipse cx="805" cy="156" rx="90" ry="195" transform="rotate(53 805 156)" />
+    <ellipse cx="810" cy="153.8" rx="90" ry="195" transform="rotate(56 810 153.8)" />
+    <ellipse cx="815" cy="151.6" rx="90" ry="195" transform="rotate(59 815 151.6)" />
+    <ellipse cx="820" cy="149.4" rx="90" ry="195" transform="rotate(62 820 149.4)" />
+    <ellipse cx="825" cy="147.2" rx="90" ry="195" transform="rotate(65 825 147.2)" />
+    <ellipse cx="830" cy="145" rx="90" ry="195" transform="rotate(68 830 145)" />
+    <ellipse cx="835" cy="142.8" rx="90" ry="195" transform="rotate(71 835 142.8)" />
+    <ellipse cx="840" cy="140.6" rx="90" ry="195" transform="rotate(74 840 140.6)" />
+    <ellipse cx="845" cy="138.4" rx="90" ry="195" transform="rotate(77 845 138.4)" />
+    <ellipse cx="850" cy="136.2" rx="90" ry="195" transform="rotate(80 850 136.2)" />
+    <ellipse cx="855" cy="134" rx="90" ry="195" transform="rotate(83 855 134)" />
+    <ellipse cx="860" cy="131.8" rx="90" ry="195" transform="rotate(86 860 131.8)" />
+    <ellipse cx="865" cy="129.6" rx="90" ry="195" transform="rotate(89 865 129.6)" />
+    <ellipse cx="870" cy="127.4" rx="90" ry="195" transform="rotate(92 870 127.4)" />
+    <ellipse cx="875" cy="125.2" rx="90" ry="195" transform="rotate(95 875 125.2)" />
+    <ellipse cx="880" cy="123" rx="90" ry="195" transform="rotate(98 880 123)" />
+    <ellipse cx="885" cy="120.8" rx="90" ry="195" transform="rotate(101 885 120.8)" />
+    <ellipse cx="890" cy="118.6" rx="90" ry="195" transform="rotate(104 890 118.6)" />
+    <ellipse cx="895" cy="116.4" rx="90" ry="195" transform="rotate(107 895 116.4)" />
+    <ellipse cx="900" cy="114.2" rx="90" ry="195" transform="rotate(110 900 114.2)" />
+    <ellipse cx="905" cy="112" rx="90" ry="195" transform="rotate(113 905 112)" />
+    <ellipse cx="910" cy="109.8" rx="90" ry="195" transform="rotate(116 910 109.8)" />
+    <ellipse cx="915" cy="107.6" rx="90" ry="195" transform="rotate(119 915 107.6)" />
+    <ellipse cx="920" cy="105.4" rx="90" ry="195" transform="rotate(122 920 105.4)" />
+    <ellipse cx="925" cy="103.2" rx="90" ry="195" transform="rotate(125 925 103.2)" />
+    <ellipse cx="930" cy="101" rx="90" ry="195" transform="rotate(128 930 101)" />
+    <ellipse cx="935" cy="98.8" rx="90" ry="195" transform="rotate(131 935 98.8)" />
+    <ellipse cx="940" cy="96.6" rx="90" ry="195" transform="rotate(134 940 96.6)" />
+    <ellipse cx="945" cy="94.4" rx="90" ry="195" transform="rotate(137 945 94.4)" />
+    <ellipse cx="950" cy="92.2" rx="90" ry="195" transform="rotate(140 950 92.2)" />
+    <ellipse cx="955" cy="90" rx="90" ry="195" transform="rotate(143 955 90)" />
+    </g>
+    <g color="#284be0" transform="translate(46 31) scale(.49)"><g fill="none" stroke="currentColor" stroke-width="3.4">
+    <ellipse cx="32" cy="32" rx="11" ry="29" transform="rotate(0 32 32)" />
+    <ellipse cx="32" cy="32" rx="11" ry="29" transform="rotate(30 32 32)" />
+    <ellipse cx="32" cy="32" rx="11" ry="29" transform="rotate(60 32 32)" />
+    <ellipse cx="32" cy="32" rx="11" ry="29" transform="rotate(90 32 32)" />
+    <ellipse cx="32" cy="32" rx="11" ry="29" transform="rotate(120 32 32)" />
+    <ellipse cx="32" cy="32" rx="11" ry="29" transform="rotate(150 32 32)" />
+  </g></g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="94" y="53" fill="#2447cb" font-size="16.5" font-weight="bold" letter-spacing="2.5">HUMAN–COMPUTER INTERACTION</text>
+      <text x="43" y="151" fill="#121b33" font-family="Georgia, 'Times New Roman', serif" font-size="94" letter-spacing="-4">JungMin Lee<tspan fill="#294ee9">.</tspan></text>
+      <text x="49" y="202" fill="#354461" font-size="23">HAI Lab  ·  Kangwon National University</text>
+    </g>
+  </g>
+</svg>
