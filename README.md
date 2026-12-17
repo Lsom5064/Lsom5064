@@ -1,8 +1,10 @@
 [![JungMin Lee — Human–Computer Interaction at HAI Lab, Kangwon National University](./header.svg)](https://lsom5064.github.io/)
 
-I’m a master’s student at [HAI Lab](https://hai.kangwon.ac.kr/). I study how people use their phones, from the way a screen reader moves through a page to the way someone describes an app they want to build.
+I’m a master’s student in [HAI Lab](https://hai.kangwon.ac.kr/) at Kangwon National University. I expect to graduate in **February 2027**.
 
-[Research](https://lsom5064.github.io/#research) · [Publications](https://lsom5064.github.io/#publications) · [Email](mailto:jungminlee@hai.kangwon.ac.kr)
+I study how people use their phones, from the way a screen reader moves through a page to the way someone describes an app they want to build.
+
+[Research](https://lsom5064.github.io/#research) · [Publications](https://lsom5064.github.io/#publications) · [lsom5064@gmail.com](mailto:lsom5064@gmail.com)
 
 ## [VibeFactory](https://github.com/Lsom5064/VibeFactory)
 
